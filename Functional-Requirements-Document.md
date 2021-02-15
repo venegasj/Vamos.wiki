@@ -5,7 +5,7 @@
 | 1 | User should be able to create a profile       | High    |None|
 | 2 | User should be able to edit profile| High    |None|
 | 3 | User should be able to set their location| High    |None|
-| 4 | User should be able to message with other users  | High    |None|
+| 4 | User should be able to send messages to other users  | High    |None|
 | 5 | User should be able to see other available users in the area | High    |None|
 | 6 | User should be able to schedule tasks| High    |None|
 | 7 | User should be able to review other users | High    |None|
@@ -16,9 +16,9 @@
 | 12 | User should be able to block users | High    |None|
 | 13 | User should be able to turn off and on their location | High    |None|
 | 14 | User should be able to access details of past hangouts  | High    |None|
-| 15 | User should be able to  | High    |None|
-| 16 | User should be able to  | High    |None|
-| 17 | User should be able to  | High    |None|
+| 15 | User should be able to link other social media accounts  | High    |None|
+| 16 | User should be able to verify their identity  | High    |None|
+| 17 | User should be able to reach help with VAMOS customer support  | High    |None|
 | 18 | User should be able to filter through preferences | High    |None|
 | 19 | User should be able to filter through users  | High    |None|
-| 20 | User should be able to send recommendations to VAMOS? | High    |None|
+| 20 | User should be able to make complaints to VAMOS customer support | High    |None|
