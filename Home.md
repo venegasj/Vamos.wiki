@@ -1,2 +1,4 @@
 # Project Documentation for the VAMOS? app
 [Functional Requirements Document](https://github.com/venegasj/Vamos/wiki/Functional-Requirements-Document)
+
+[Non-Functional Requirements](https://github.com/venegasj/Vamos/wiki/Non-Functional-Requirements)
