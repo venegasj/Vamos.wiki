@@ -11,14 +11,14 @@
 | 7 | User should be able to review other users | High    |None|
 | 8 | User should be able to view other reviews  | High    |None|
 | 9 | User should be able to accept/decline requests | High    |None|
-| 10 | User should be able to   | High    |None|
-| 11 | User should be able to  | High    |None|
-| 12 | User should be able to  | High    |None|
-| 13 | User should be able to  | High    |None|
-| 14 | User should be able to  | High    |None|
+| 10 | User should be able to set time frames  | High    |None|
+| 11 | User should be able to change their availability status | High    |None|
+| 12 | User should be able to block users | High    |None|
+| 13 | User should be able to turn off and on their location | High    |None|
+| 14 | User should be able to access details of past hangouts  | High    |None|
 | 15 | User should be able to  | High    |None|
 | 16 | User should be able to  | High    |None|
 | 17 | User should be able to  | High    |None|
-| 18 | User should be able to  | High    |None|
-| 19 | User should be able to  | High    |None|
-| 20 | User should be able to  | High    |None|
+| 18 | User should be able to filter through preferences | High    |None|
+| 19 | User should be able to filter through users  | High    |None|
+| 20 | User should be able to send recommendations to VAMOS? | High    |None|
