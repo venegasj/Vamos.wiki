@@ -2,3 +2,5 @@
 [Functional Requirements Document](https://github.com/venegasj/Vamos/wiki/Functional-Requirements-Document)
 
 [Non-Functional Requirements](https://github.com/venegasj/Vamos/wiki/Non-Functional-Requirements)
+
+[Improved Use-Case Diagram](https://github.com/venegasj/Vamos/wiki/Improved-Use-Case-Diagram)
