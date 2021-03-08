@@ -2,8 +2,8 @@
 
 | ID| Requirement | Priority | Comment |
 |---| ---         |---       |---      |
-| 1 | User should be able to create a profile       | High    |None|
-| 2 | User should be able to edit profile| High    |None|
+| 1 | User should be able to create an account       | High    |None|
+| 2 | User should be able to customize profile| High    |None|
 | 3 | User should be able to set their location| High    |None|
 | 4 | User should be able to send messages to other users  | High    |None|
 | 5 | User should be able to see other available users in the area | High    |None|
@@ -29,6 +29,10 @@
 | 25 | User should be able to make complaints with VAMOS customer support | High    |None|
 | 26 | Famous user should be able to post ADs | High    |None|
 | 27 | Famous user should be able to verify themselves as a famous user | High    |None|
+| 28 | User should be able to login | High    |None|
+| 27 | User should be able to reset password | High    |None|
+
+
 
 
 
