@@ -4,3 +4,5 @@
 [Non-Functional Requirements](https://github.com/venegasj/Vamos/wiki/Non-Functional-Requirements)
 
 [Improved Use-Case Diagram](https://github.com/venegasj/Vamos/wiki/Improved-Use-Case-Diagram)
+
+[Registration Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Registration-Sequence-Diagram)
