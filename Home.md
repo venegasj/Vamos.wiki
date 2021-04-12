@@ -6,3 +6,5 @@
 [Improved Use-Case Diagram](https://github.com/venegasj/Vamos/wiki/Improved-Use-Case-Diagram)
 
 [Registration Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Registration-Sequence-Diagram)
+
+[Send Message Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Send-Message-Sequence-Diagram)
