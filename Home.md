@@ -7,4 +7,6 @@
 
 [Registration Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Registration-Sequence-Diagram)
 
+[Login Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Login-Sequence-Diagram)
+
 [Send Message Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Send-Message-Sequence-Diagram)
