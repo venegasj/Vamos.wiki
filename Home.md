@@ -11,10 +11,10 @@
 
 [Send Message Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Send-Message-Sequence-Diagram)
 
-[Customize Profile](https://github.com/venegasj/Vamos/wiki/Customize-Profile-Sequence-Diagram
+[Customize Profile Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Customize-Profile-Sequence-Diagram)
 
-[Access Details](https://github.com/venegasj/Vamos/wiki/Access-Details-Sequence-Diagram)
+[Access Details Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Access-Details-Sequence-Diagram)
 
 [See Available Users Sequence Diagram](https://github.com/venegasj/Vamos/wiki/See-Available-Users-Sequence-Diagram)
 
-[Schedule Tasks](https://github.com/venegasj/Vamos/wiki/Schedule-Tasks-Sequence-Diagram)
+[Schedule Tasks Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Schedule-Tasks-Sequence-Diagram)
