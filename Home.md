@@ -18,3 +18,13 @@
 [See Available Users Sequence Diagram](https://github.com/venegasj/Vamos/wiki/See-Available-Users-Sequence-Diagram)
 
 [Schedule Tasks Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Schedule-Tasks-Sequence-Diagram)
+
+[Review other Users Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Review-Other-Users-Sequence-Diagram)
+
+[View other Reviews Sequence Diagram](https://github.com/venegasj/Vamos/wiki/View-Other-Reviews-Sequence-Diagram)
+
+[Get Support Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Get-Support-Sequence-Diagram)
+
+[Post Ads Sequence Diagrams](https://github.com/venegasj/Vamos/wiki/Post-Ads-Sequence-Diagram)
+
+[Verify Sequence Diagrams](https://github.com/venegasj/Vamos/wiki/Verify-Sequence-Diagram)
