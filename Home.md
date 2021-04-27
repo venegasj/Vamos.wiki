@@ -28,3 +28,6 @@
 [Post Ads Sequence Diagrams](https://github.com/venegasj/Vamos/wiki/Post-Ads-Sequence-Diagram)
 
 [Verify Sequence Diagrams](https://github.com/venegasj/Vamos/wiki/Verify-Sequence-Diagram)
+
+[Link Social Media Sequence Diagrams](https://github.com/venegasj/Vamos/wiki/Link-Social-Media-Sequence-Diagram)
+
