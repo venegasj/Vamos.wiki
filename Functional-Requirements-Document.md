@@ -22,12 +22,12 @@
 | 18 | User should be able to filter through preferences | High    |None|
 | 19 | User should be able to filter through users  | High    |None|
 | 20 | User should be able to make complaints to VAMOS customer support | High    |None|
-| 22 | User should be able to report a user | High    |None|
-| 23 | User should be able to set events | High    |None|
-| 24 | User should be able to ask questions with VAMOS customer support | High    |None|
-| 26 | Famous user should be able to post ADs | High    |None|
-| 27 | Famous user should be able to verify themselves as a famous user | High    |None|
-| 28 | User should be able to login | High    |None|
+| 21 | User should be able to report a user | High    |None|
+| 22 | User should be able to set events | High    |None|
+| 23 | User should be able to ask questions with VAMOS customer support | High    |None|
+| 24 | Famous user should be able to post ADs | High    |None|
+| 25 | Famous user should be able to verify themselves as a famous user | High    |None|
+| 26 | User should be able to login | High    |None|
 | 27 | User should be able to reset password | High    |None|
 
 
