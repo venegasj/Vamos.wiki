@@ -17,7 +17,7 @@
 
 [See Available Users Sequence Diagram](https://github.com/venegasj/Vamos/wiki/See-Available-Users-Sequence-Diagram)
 
-[Schedule Tasks Sequence Diagram:Events and Time Frames](https://github.com/venegasj/Vamos/wiki/Schedule-Tasks-Sequence-Diagram(Events-and-Time-Frames)
+[Schedule Tasks Sequence Diagram:Events and Time Frames](https://github.com/venegasj/Vamos/wiki/Schedule-Tasks-Sequence-Diagram(Events-and-Time-Frames))
 
 [Review other Users Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Review-Other-Users-Sequence-Diagram)
 
