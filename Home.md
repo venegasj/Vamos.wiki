@@ -9,7 +9,7 @@
 
 [Login Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Login-Sequence-Diagram)
 
-[Send Message Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Send-Message-Sequence-Diagram)
+[Send Message Sequence Diagram:Report, Block, Requests](https://github.com/venegasj/Vamos/wiki/Send-Message-Sequence-Diagram(Report,-Block,-Requests))
 
 [Customize Profile Sequence Diagram: Location Status and Availability](https://github.com/venegasj/Vamos/wiki/Customize-Profile-Sequence-Diagram(Location-Status-and-Availability))
 
