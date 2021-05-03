@@ -23,7 +23,7 @@
 
 [View other Reviews Sequence Diagram](https://github.com/venegasj/Vamos/wiki/View-Other-Reviews-Sequence-Diagram)
 
-[Get Support Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Get-Support-Sequence-Diagram)
+[Get Support Sequence Diagram: Q&As](https://github.com/venegasj/Vamos/wiki/Get-Support-Sequence-Diagram(Q&As))
 
 [Post Ads Sequence Diagrams](https://github.com/venegasj/Vamos/wiki/Post-Ads-Sequence-Diagram)
 
