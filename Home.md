@@ -11,7 +11,7 @@
 
 [Send Message Sequence Diagram:Report, Block, Requests](https://github.com/venegasj/Vamos/wiki/Send-Message-Sequence-Diagram(Report,-Block,-Requests))
 
-[Customize Profile Sequence Diagram: Location Status and Availability](https://github.com/venegasj/Vamos/wiki/Customize-Profile-Sequence-Diagram(Location-Status-and-Availability))
+[Customize Profile Sequence Diagram: Location Status, Availability, Change Password](https://github.com/venegasj/Vamos/wiki/Customize-Profile-Sequence-Diagram(Location-Status,-Availability,-Change-Password))
 
 [Access Details Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Access-Details-Sequence-Diagram)
 
