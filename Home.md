@@ -15,7 +15,7 @@
 
 [Access Details Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Access-Details-Sequence-Diagram)
 
-[See Available Users Sequence Diagram: Filter Preferences](https://github.com/venegasj/Vamos/wiki/See-Available-Users-Sequence-Diagram(Filter-Preferences))
+[See Available Users Sequence Diagram: Filter Preferences and Filter Users](https://github.com/venegasj/Vamos/wiki/See-Available-Users-Sequence-Diagram(Filter-Preferences-and-Filter-Users))
 
 [Schedule Tasks Sequence Diagram: Events and Time Frames](https://github.com/venegasj/Vamos/wiki/Schedule-Tasks-Sequence-Diagram(Events-and-Time-Frames))
 
