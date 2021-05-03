@@ -11,7 +11,7 @@
 
 [Send Message Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Send-Message-Sequence-Diagram)
 
-[Customize Profile Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Customize-Profile-Sequence-Diagram)
+[Customize Profile Sequence Diagram: Location Status and Availability](https://github.com/venegasj/Vamos/wiki/Customize-Profile-Sequence-Diagram(Location-Status-and-Availability))
 
 [Access Details Sequence Diagram](https://github.com/venegasj/Vamos/wiki/Access-Details-Sequence-Diagram)
 
