@@ -24,7 +24,7 @@
 | 20 | User should be able to make complaints to VAMOS customer support | High    |None|
 | 21 | User should be able to report a user | High    |None|
 | 22 | User should be able to set events | High    |None|
-| 23 | User should be able to ask questions with VAMOS customer support | High    |None|
+| 23 | User should be able to access questions with VAMOS customer support | High    |None|
 | 24 | Famous user should be able to post ADs | High    |None|
 | 25 | Famous user should be able to verify themselves as a famous user | High    |None|
 | 26 | User should be able to login | High    |None|
