@@ -1,2 +1,2 @@
 Customize Profile Sequence Diagram
-![](https://raw.githubusercontent.com/venegasj/Vamos/gh-pages/CustomizeProfile.png)
+![](https://raw.githubusercontent.com/venegasj/Vamos/gh-pages/NewCustomize.png)
