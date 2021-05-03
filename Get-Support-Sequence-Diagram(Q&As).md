@@ -1,2 +1,2 @@
 Get Support Sequence Diagram
-![](https://raw.githubusercontent.com/venegasj/Vamos/gh-pages/GetSupport.png)
+![](https://raw.githubusercontent.com/venegasj/Vamos/gh-pages/NewSupport.png)
