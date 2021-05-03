@@ -25,7 +25,7 @@
 | 21 | Famous user should be able to post ADs | High    |None|
 | 22 | Famous user should be able to verify themselves as a famous user | High    |None|
 | 23 | User should be able to login | High    |None|
-| 24 | User should be able to reset password | High    |None|
+| 24 | User should be able to change password | High    |None|
 
 
 
